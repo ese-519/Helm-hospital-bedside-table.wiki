@@ -1,7 +1,5 @@
 Welcome to the Helm-hospital-bedside-table wiki!
 
-(which is kind of a tutorial on the part that you found most challenging). 
-
 Two parts of the project proved to be most challenging for us: 
 (1) Initializing / logic for all of the inputs
 (2) Power distribution / management
